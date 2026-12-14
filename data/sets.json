@@ -41980,7 +41980,8 @@
       20739,
       22322,
       24188,
-      26256
+      26256,
+      35058
     ],
     "effects": []
   },
@@ -54193,6 +54194,276 @@
     "effects": []
   },
   {
+    "id": 1106,
+    "fr": "Panoplie des naufragés Dixiens",
+    "itemIds": [
+      34695,
+      34696,
+      34697,
+      34698,
+      34699,
+      34700,
+      34701,
+      34702,
+      34703
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 118,
+          "from": 5,
+          "to": 0
+        },
+        {
+          "effectId": 126,
+          "from": 5,
+          "to": 0
+        },
+        {
+          "effectId": 119,
+          "from": 5,
+          "to": 0
+        },
+        {
+          "effectId": 123,
+          "from": 5,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 112,
+          "from": 1,
+          "to": 0
+        },
+        {
+          "effectId": 119,
+          "from": 10,
+          "to": 0
+        },
+        {
+          "effectId": 123,
+          "from": 10,
+          "to": 0
+        },
+        {
+          "effectId": 126,
+          "from": 10,
+          "to": 0
+        },
+        {
+          "effectId": 118,
+          "from": 10,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 112,
+          "from": 1,
+          "to": 0
+        },
+        {
+          "effectId": 119,
+          "from": 15,
+          "to": 0
+        },
+        {
+          "effectId": 123,
+          "from": 15,
+          "to": 0
+        },
+        {
+          "effectId": 126,
+          "from": 15,
+          "to": 0
+        },
+        {
+          "effectId": 118,
+          "from": 15,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 112,
+          "from": 2,
+          "to": 0
+        },
+        {
+          "effectId": 119,
+          "from": 20,
+          "to": 0
+        },
+        {
+          "effectId": 123,
+          "from": 20,
+          "to": 0
+        },
+        {
+          "effectId": 126,
+          "from": 20,
+          "to": 0
+        },
+        {
+          "effectId": 118,
+          "from": 20,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 112,
+          "from": 2,
+          "to": 0
+        },
+        {
+          "effectId": 119,
+          "from": 25,
+          "to": 0
+        },
+        {
+          "effectId": 123,
+          "from": 25,
+          "to": 0
+        },
+        {
+          "effectId": 126,
+          "from": 25,
+          "to": 0
+        },
+        {
+          "effectId": 118,
+          "from": 25,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 112,
+          "from": 3,
+          "to": 0
+        },
+        {
+          "effectId": 119,
+          "from": 30,
+          "to": 0
+        },
+        {
+          "effectId": 123,
+          "from": 30,
+          "to": 0
+        },
+        {
+          "effectId": 126,
+          "from": 30,
+          "to": 0
+        },
+        {
+          "effectId": 118,
+          "from": 30,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 112,
+          "from": 3,
+          "to": 0
+        },
+        {
+          "effectId": 119,
+          "from": 35,
+          "to": 0
+        },
+        {
+          "effectId": 123,
+          "from": 35,
+          "to": 0
+        },
+        {
+          "effectId": 126,
+          "from": 35,
+          "to": 0
+        },
+        {
+          "effectId": 118,
+          "from": 35,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 112,
+          "from": 4,
+          "to": 0
+        },
+        {
+          "effectId": 119,
+          "from": 40,
+          "to": 0
+        },
+        {
+          "effectId": 123,
+          "from": 40,
+          "to": 0
+        },
+        {
+          "effectId": 126,
+          "from": 40,
+          "to": 0
+        },
+        {
+          "effectId": 118,
+          "from": 40,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": 1107,
+    "fr": "Panoplie des Charbosaures",
+    "itemIds": [
+      34719,
+      34720,
+      34721
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 174,
+          "from": 50,
+          "to": 0
+        },
+        {
+          "effectId": 138,
+          "from": 10,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 182,
+          "from": 1,
+          "to": 0
+        },
+        {
+          "effectId": 138,
+          "from": 20,
+          "to": 0
+        },
+        {
+          "effectId": 174,
+          "from": 100,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
     "id": 1108,
     "fr": "Panoplie d'apparat de Porcelune",
     "itemIds": [
@@ -54262,13 +54533,471 @@
     "effects": []
   },
   {
+    "id": 1114,
+    "fr": "Panoplie des Zéphyvernes",
+    "itemIds": [
+      34722,
+      34723,
+      34724
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 752,
+          "from": 3,
+          "to": 0
+        },
+        {
+          "effectId": 138,
+          "from": 10,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 182,
+          "from": 1,
+          "to": 0
+        },
+        {
+          "effectId": 752,
+          "from": 6,
+          "to": 0
+        },
+        {
+          "effectId": 138,
+          "from": 20,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": 1115,
+    "fr": "Panoplie Mandragon",
+    "itemIds": [
+      34725,
+      34726,
+      34727
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 753,
+          "from": 3,
+          "to": 0
+        },
+        {
+          "effectId": 138,
+          "from": 10,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 182,
+          "from": 1,
+          "to": 0
+        },
+        {
+          "effectId": 753,
+          "from": 6,
+          "to": 0
+        },
+        {
+          "effectId": 138,
+          "from": 20,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": 1116,
+    "fr": "Panoplie Thalassydre",
+    "itemIds": [
+      34734,
+      34735,
+      34736
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 115,
+          "from": 3,
+          "to": 0
+        },
+        {
+          "effectId": 138,
+          "from": 10,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 182,
+          "from": 1,
+          "to": 0
+        },
+        {
+          "effectId": 138,
+          "from": 20,
+          "to": 0
+        },
+        {
+          "effectId": 115,
+          "from": 6,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": 1117,
+    "fr": "Panoplie Prismantique",
+    "itemIds": [
+      34728,
+      34729,
+      34730
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 124,
+          "from": 10,
+          "to": 0
+        },
+        {
+          "effectId": 240,
+          "from": 5,
+          "to": 0
+        },
+        {
+          "effectId": 243,
+          "from": 5,
+          "to": 0
+        },
+        {
+          "effectId": 241,
+          "from": 5,
+          "to": 0
+        },
+        {
+          "effectId": 242,
+          "from": 5,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 117,
+          "from": 1,
+          "to": 0
+        },
+        {
+          "effectId": 124,
+          "from": 20,
+          "to": 0
+        },
+        {
+          "effectId": 240,
+          "from": 10,
+          "to": 0
+        },
+        {
+          "effectId": 243,
+          "from": 10,
+          "to": 0
+        },
+        {
+          "effectId": 241,
+          "from": 10,
+          "to": 0
+        },
+        {
+          "effectId": 242,
+          "from": 10,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": 1118,
+    "fr": "Panoplie des Ombrâmes",
+    "itemIds": [
+      34731,
+      34732,
+      34733
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 112,
+          "from": 2,
+          "to": 0
+        },
+        {
+          "effectId": 138,
+          "from": 10,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 182,
+          "from": 1,
+          "to": 0
+        },
+        {
+          "effectId": 138,
+          "from": 20,
+          "to": 0
+        },
+        {
+          "effectId": 112,
+          "from": 4,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": 1119,
+    "fr": "Cendres de Guira",
+    "itemIds": [
+      34737,
+      34738,
+      34739
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 138,
+          "from": 80,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 138,
+          "from": 80,
+          "to": 0
+        },
+        {
+          "effectId": 111,
+          "from": 1,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": 1120,
+    "fr": "Reliques d'Elil",
+    "itemIds": [
+      34740,
+      34741,
+      34742
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 125,
+          "from": 200,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 125,
+          "from": 200,
+          "to": 0
+        },
+        {
+          "effectId": 111,
+          "from": 1,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": 1121,
+    "fr": "Souvenirs de Ninma",
+    "itemIds": [
+      34743,
+      34744,
+      34745
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 111,
+          "from": 1,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 111,
+          "from": 2,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": 1122,
+    "fr": "Vestiges de Tiama",
+    "itemIds": [
+      34752,
+      34753,
+      34754
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 115,
+          "from": 10,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 115,
+          "from": 10,
+          "to": 0
+        },
+        {
+          "effectId": 111,
+          "from": 1,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": 1123,
+    "fr": "Trésors d'Utu",
+    "itemIds": [
+      34746,
+      34747,
+      34748
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 212,
+          "from": 4,
+          "to": 0
+        },
+        {
+          "effectId": 214,
+          "from": 4,
+          "to": 0
+        },
+        {
+          "effectId": 213,
+          "from": 4,
+          "to": 0
+        },
+        {
+          "effectId": 211,
+          "from": 4,
+          "to": 0
+        },
+        {
+          "effectId": 210,
+          "from": 4,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 212,
+          "from": 4,
+          "to": 0
+        },
+        {
+          "effectId": 111,
+          "from": 1,
+          "to": 0
+        },
+        {
+          "effectId": 214,
+          "from": 4,
+          "to": 0
+        },
+        {
+          "effectId": 213,
+          "from": 4,
+          "to": 0
+        },
+        {
+          "effectId": 211,
+          "from": 4,
+          "to": 0
+        },
+        {
+          "effectId": 210,
+          "from": 4,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
+    "id": 1124,
+    "fr": "Stigmates d'Eresh",
+    "itemIds": [
+      34749,
+      34750,
+      34751
+    ],
+    "effects": [
+      [],
+      [
+        {
+          "effectId": 752,
+          "from": 40,
+          "to": 0
+        }
+      ],
+      [
+        {
+          "effectId": 752,
+          "from": 40,
+          "to": 0
+        },
+        {
+          "effectId": 111,
+          "from": 1,
+          "to": 0
+        }
+      ]
+    ]
+  },
+  {
     "id": 1125,
     "fr": "Panoplie d'apparat de Zabelle",
     "itemIds": [
       34795,
       34796,
       34797,
-      34798
+      34798,
+      34837,
+      34840
     ],
     "effects": []
   },
@@ -54290,6 +55019,98 @@
       34801,
       34803,
       34806
+    ],
+    "effects": []
+  },
+  {
+    "id": 1128,
+    "fr": "Panoplie d'apparat préhistorique",
+    "itemIds": [
+      34908,
+      34909,
+      34910,
+      34911,
+      34913
+    ],
+    "effects": []
+  },
+  {
+    "id": 1129,
+    "fr": "Panoplie d'apparat de la Démone VIII",
+    "itemIds": [
+      34949,
+      34950,
+      34952,
+      34956
+    ],
+    "effects": []
+  },
+  {
+    "id": 1130,
+    "fr": "Panoplie d'apparat diaprée de la Démone VIII",
+    "itemIds": [
+      34951,
+      34953,
+      34954,
+      34955
+    ],
+    "effects": []
+  },
+  {
+    "id": 1131,
+    "fr": "Panoplie d'apparat de la source",
+    "itemIds": [
+      34991,
+      34992,
+      34993,
+      34994,
+      34995,
+      34996
+    ],
+    "effects": []
+  },
+  {
+    "id": 1132,
+    "fr": "Panoplie d'apparat Glucolique",
+    "itemIds": [
+      34998,
+      34999,
+      35000,
+      35001
+    ],
+    "effects": []
+  },
+  {
+    "id": 1133,
+    "fr": "Panoplie d'apparat Bellaphone",
+    "itemIds": [
+      35006,
+      35007,
+      35008,
+      35009,
+      35010,
+      35011
+    ],
+    "effects": []
+  },
+  {
+    "id": 1134,
+    "fr": "Panoplie d'apparat de la loterie Turquoise",
+    "itemIds": [
+      34128,
+      34129,
+      34130,
+      34131
+    ],
+    "effects": []
+  },
+  {
+    "id": 1135,
+    "fr": "Panoplie d'apparat Festivan",
+    "itemIds": [
+      35051,
+      35052,
+      35066
     ],
     "effects": []
   }
