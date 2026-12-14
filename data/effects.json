@@ -440,6 +440,17 @@
     "en": ""
   },
   {
+    "id": 64,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "",
+    "en": ""
+  },
+  {
     "id": 77,
     "characteristic": 0,
     "elementId": -1,
@@ -776,7 +787,7 @@
     "operator": "+",
     "isInPercent": false,
     "useInFight": false,
-    "bonusType": 0,
+    "bonusType": 1,
     "fr": "Rend points de vie",
     "en": "Gives back Health Points"
   },
@@ -1113,7 +1124,7 @@
   {
     "id": 145,
     "characteristic": 16,
-    "elementId": -1,
+    "elementId": 5,
     "operator": "-",
     "isInPercent": false,
     "useInFight": false,
@@ -1707,7 +1718,7 @@
   {
     "id": 210,
     "characteristic": 33,
-    "elementId": -1,
+    "elementId": 1,
     "operator": "+",
     "isInPercent": true,
     "useInFight": false,
@@ -1718,7 +1729,7 @@
   {
     "id": 211,
     "characteristic": 35,
-    "elementId": -1,
+    "elementId": 3,
     "operator": "+",
     "isInPercent": true,
     "useInFight": false,
@@ -1729,7 +1740,7 @@
   {
     "id": 212,
     "characteristic": 36,
-    "elementId": -1,
+    "elementId": 4,
     "operator": "+",
     "isInPercent": true,
     "useInFight": false,
@@ -1740,7 +1751,7 @@
   {
     "id": 213,
     "characteristic": 34,
-    "elementId": -1,
+    "elementId": 2,
     "operator": "+",
     "isInPercent": true,
     "useInFight": false,
@@ -1751,7 +1762,7 @@
   {
     "id": 214,
     "characteristic": 37,
-    "elementId": -1,
+    "elementId": 0,
     "operator": "+",
     "isInPercent": true,
     "useInFight": false,
@@ -1762,7 +1773,7 @@
   {
     "id": 215,
     "characteristic": 33,
-    "elementId": -1,
+    "elementId": 1,
     "operator": "-",
     "isInPercent": true,
     "useInFight": false,
@@ -1773,7 +1784,7 @@
   {
     "id": 216,
     "characteristic": 35,
-    "elementId": -1,
+    "elementId": 3,
     "operator": "-",
     "isInPercent": true,
     "useInFight": false,
@@ -1784,7 +1795,7 @@
   {
     "id": 217,
     "characteristic": 36,
-    "elementId": -1,
+    "elementId": 4,
     "operator": "-",
     "isInPercent": true,
     "useInFight": false,
@@ -1795,7 +1806,7 @@
   {
     "id": 218,
     "characteristic": 34,
-    "elementId": -1,
+    "elementId": 2,
     "operator": "-",
     "isInPercent": true,
     "useInFight": false,
@@ -1806,7 +1817,7 @@
   {
     "id": 219,
     "characteristic": 37,
-    "elementId": -1,
+    "elementId": 0,
     "operator": "-",
     "isInPercent": true,
     "useInFight": false,
@@ -1927,7 +1938,7 @@
   {
     "id": 240,
     "characteristic": 54,
-    "elementId": -1,
+    "elementId": 1,
     "operator": "+",
     "isInPercent": false,
     "useInFight": false,
@@ -1938,7 +1949,7 @@
   {
     "id": 241,
     "characteristic": 56,
-    "elementId": -1,
+    "elementId": 3,
     "operator": "+",
     "isInPercent": false,
     "useInFight": false,
@@ -1949,7 +1960,7 @@
   {
     "id": 242,
     "characteristic": 57,
-    "elementId": -1,
+    "elementId": 4,
     "operator": "+",
     "isInPercent": false,
     "useInFight": false,
@@ -1960,7 +1971,7 @@
   {
     "id": 243,
     "characteristic": 55,
-    "elementId": -1,
+    "elementId": 2,
     "operator": "+",
     "isInPercent": false,
     "useInFight": false,
@@ -1971,7 +1982,7 @@
   {
     "id": 244,
     "characteristic": 58,
-    "elementId": -1,
+    "elementId": 0,
     "operator": "+",
     "isInPercent": false,
     "useInFight": false,
@@ -1993,7 +2004,7 @@
   {
     "id": 246,
     "characteristic": 56,
-    "elementId": -1,
+    "elementId": 3,
     "operator": "-",
     "isInPercent": false,
     "useInFight": false,
@@ -2004,7 +2015,7 @@
   {
     "id": 247,
     "characteristic": 57,
-    "elementId": -1,
+    "elementId": 4,
     "operator": "-",
     "isInPercent": false,
     "useInFight": false,
@@ -2015,7 +2026,7 @@
   {
     "id": 248,
     "characteristic": 55,
-    "elementId": -1,
+    "elementId": 2,
     "operator": "-",
     "isInPercent": false,
     "useInFight": false,
@@ -2026,7 +2037,7 @@
   {
     "id": 249,
     "characteristic": 58,
-    "elementId": -1,
+    "elementId": 0,
     "operator": "-",
     "isInPercent": false,
     "useInFight": false,
@@ -2526,8 +2537,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Applique une aura sur la cible",
-    "en": "Applies an aura on the target"
+    "fr": "Applique une aura",
+    "en": "Applies an aura"
   },
   {
     "id": 404,
@@ -2537,8 +2548,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Désactive une aura de la cible",
-    "en": "Disables the target's aura"
+    "fr": "Désactive une aura",
+    "en": "Disables an aura"
   },
   {
     "id": 405,
@@ -2570,8 +2581,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Soins (fixes)",
-    "en": "Healing (fixed)"
+    "fr": "soins (fixes)",
+    "en": "healing (fixed)"
   },
   {
     "id": 408,
@@ -2581,8 +2592,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Active une aura de la cible",
-    "en": "Enables the target's aura"
+    "fr": "Active une aura",
+    "en": "Enables an aura"
   },
   {
     "id": 409,
@@ -2592,8 +2603,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Retire une aura de la cible",
-    "en": "Removes the target's aura"
+    "fr": "Retire une aura",
+    "en": "Removes an aura"
   },
   {
     "id": 410,
@@ -2741,7 +2752,7 @@
   {
     "id": 423,
     "characteristic": 88,
-    "elementId": -1,
+    "elementId": 1,
     "operator": "-",
     "isInPercent": false,
     "useInFight": false,
@@ -2763,7 +2774,7 @@
   {
     "id": 425,
     "characteristic": 89,
-    "elementId": -1,
+    "elementId": 2,
     "operator": "-",
     "isInPercent": false,
     "useInFight": false,
@@ -2785,7 +2796,7 @@
   {
     "id": 427,
     "characteristic": 90,
-    "elementId": -1,
+    "elementId": 3,
     "operator": "-",
     "isInPercent": false,
     "useInFight": false,
@@ -2807,7 +2818,7 @@
   {
     "id": 429,
     "characteristic": 91,
-    "elementId": -1,
+    "elementId": 4,
     "operator": "-",
     "isInPercent": false,
     "useInFight": false,
@@ -2829,7 +2840,7 @@
   {
     "id": 431,
     "characteristic": 92,
-    "elementId": -1,
+    "elementId": 0,
     "operator": "-",
     "isInPercent": false,
     "useInFight": false,
@@ -2845,8 +2856,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Augmente la taille d'une aura de la cible",
-    "en": "Increases the size of the target's aura"
+    "fr": "+ Taille d'aura",
+    "en": "+ aura size"
   },
   {
     "id": 433,
@@ -2856,8 +2867,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Réduit la taille d'une aura de la cible",
-    "en": "Decreases the size of the target's aura"
+    "fr": "- Taille d'aura",
+    "en": "- aura size"
   },
   {
     "id": 434,
@@ -2867,7 +2878,7 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Modifie la zone de l'aura de la cible",
+    "fr": "Change la zone d'une aura",
     "en": "Changes an aura's area of effect"
   },
   {
@@ -4077,8 +4088,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "",
-    "en": ""
+    "fr": "Puissance résiduelle de forgemagie",
+    "en": "[!] Puissance résiduelle de forgemagie"
   },
   {
     "id": 816,
@@ -4375,7 +4386,7 @@
     "useInFight": false,
     "bonusType": 0,
     "fr": "État",
-    "en": "} state"
+    "en": "state"
   },
   {
     "id": 951,
@@ -4386,7 +4397,7 @@
     "useInFight": false,
     "bonusType": 0,
     "fr": "Enlève l'état",
-    "en": "Removes the } state"
+    "en": "Removes the state"
   },
   {
     "id": 952,
@@ -4397,7 +4408,7 @@
     "useInFight": false,
     "bonusType": 0,
     "fr": "Désactive l'état",
-    "en": "Deactivates the } state"
+    "en": "Deactivates the state"
   },
   {
     "id": 955,
@@ -6556,6 +6567,17 @@
     "en": "Clears preview marks"
   },
   {
+    "id": 2118,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "Dissipe les glyphes sur la case ciblée",
+    "en": "Dissipates glyphs on the targeted cell"
+  },
+  {
     "id": 2160,
     "characteristic": 0,
     "elementId": -1,
@@ -7102,8 +7124,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Empêche les futures forgemagies",
-    "en": "No future smithmagic"
+    "fr": "Transcendé : empêche l'utilisation des runes de forgemagie et de transcendance",
+    "en": "Transcended: prevents the use of smithmagic runes and transcendence runes"
   },
   {
     "id": 2826,
@@ -8030,6 +8052,17 @@
     "en": ""
   },
   {
+    "id": 2967,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "+",
+    "isInPercent": true,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "Expérience x% (hors arènes)",
+    "en": "Experience x% (excluding arenas)"
+  },
+  {
     "id": 2971,
     "characteristic": 49,
     "elementId": -1,
@@ -8708,8 +8741,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge de Baffeur + (Max )",
-    "en": "Slapper Gauge + (max )"
+    "fr": "Jauge de perte de Sérénité + (Max )",
+    "en": "Serenity Loss Gauge + (Max )"
   },
   {
     "id": 3811,
@@ -8719,8 +8752,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge de Baffeur -",
-    "en": "Slapper Gauge -"
+    "fr": "Jauge de perte de Sérénité -",
+    "en": "Serenity Loss Gauge -"
   },
   {
     "id": 3812,
@@ -8730,8 +8763,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge de Caresseur + (Max )",
-    "en": "Patter Gauge + (max )"
+    "fr": "Jauge de gain de Sérénité + (Max )",
+    "en": "Serenity Gain Gauge + (Max )"
   },
   {
     "id": 3813,
@@ -8741,8 +8774,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge de Caresseur -",
-    "en": "Patter Gauge -"
+    "fr": "Jauge de gain de Sérénité -",
+    "en": "Serenity Gain Gauge -"
   },
   {
     "id": 3814,
@@ -8752,8 +8785,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge de Foudroyeur + (Max )",
-    "en": "Lightning Thrower Gauge + (max )"
+    "fr": "Jauge d'Endurance + (Max )",
+    "en": "Endurance Gauge + (Max )"
   },
   {
     "id": 3815,
@@ -8763,8 +8796,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge de Foudroyeur -",
-    "en": "Lightning Thrower Gauge -"
+    "fr": "Jauge d'Endurance -",
+    "en": "Endurance Gauge -"
   },
   {
     "id": 3816,
@@ -8774,8 +8807,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge d'Abreuvoir + (Max )",
-    "en": "Drinking Trough Gauge + (max )"
+    "fr": "Jauge de Maturité + (Max )",
+    "en": "Maturity Gauge + (Max )"
   },
   {
     "id": 3817,
@@ -8785,8 +8818,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge d'Abreuvoir -",
-    "en": "Drinking Trough Gauge -"
+    "fr": "Jauge de Maturité -",
+    "en": "Maturity Gauge -"
   },
   {
     "id": 3818,
@@ -8796,8 +8829,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge de Dragofesse + (Max )",
-    "en": "Dragobutt Gauge + (max )"
+    "fr": "Jauge d'Amour + (Max )",
+    "en": "Love Gauge + (Max )"
   },
   {
     "id": 3819,
@@ -8807,8 +8840,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge de Dragofesse -",
-    "en": "Dragobutt Gauge -"
+    "fr": "Jauge d'Amour -",
+    "en": "Love Gauge -"
   },
   {
     "id": 3820,
@@ -8818,8 +8851,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge de Mangeoire + (Max )",
-    "en": "Manger Gauge + (max )"
+    "fr": "Jauge d'Expérience de monture + (Max )",
+    "en": "Mount Experience Gauge + (Max )"
   },
   {
     "id": 3822,
@@ -8829,8 +8862,8 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
-    "fr": "Jauge de Mangeoire -",
-    "en": "Manger Gauge -"
+    "fr": "Jauge d'Expérience de monture -",
+    "en": "Mount Experience Gauge -"
   },
   {
     "id": 3823,
@@ -9720,7 +9753,128 @@
     "isInPercent": false,
     "useInFight": false,
     "bonusType": 0,
+    "fr": "Désactive la cellule ciblée",
+    "en": "Deactivates the targeted cell"
+  },
+  {
+    "id": 4077,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "Fixe le compteur à",
+    "en": "Sets the counter to"
+  },
+  {
+    "id": 4080,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "Téléporte sur la case ciblée",
+    "en": "Teleports to the targeted cell"
+  },
+  {
+    "id": 4081,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "Transforme des caractéristiques offensives d'un élément vers l'élément",
+    "en": "Converts offensive characteristics from one element to the element"
+  },
+  {
+    "id": 4082,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "Transforme des caractéristiques défensives d'un élément vers un autre élément au choix",
+    "en": "Converts defensive characteristics from one element to another element of your choice"
+  },
+  {
+    "id": 4083,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "Transforme les caractéristiques élémentaires offensives vers la Puissance",
+    "en": "Converts the offensive elemental characteristics to Power"
+  },
+  {
+    "id": 4180,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "Draconique : empêche l'utilisation des runes de forgemagie, de transcendance et draconiques",
+    "en": "Draconic: prevents the use of smithmagic, transcendence and draconic runes"
+  },
+  {
+    "id": 4181,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
     "fr": "",
     "en": ""
+  },
+  {
+    "id": 4182,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "",
+    "en": ""
+  },
+  {
+    "id": 4183,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "+",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "Ajoute un niveau dans la lignée courante",
+    "en": "Adds a level in the current lineage"
+  },
+  {
+    "id": 4184,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "/",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "",
+    "en": ""
+  },
+  {
+    "id": 4280,
+    "characteristic": 0,
+    "elementId": -1,
+    "operator": "",
+    "isInPercent": false,
+    "useInFight": false,
+    "bonusType": 0,
+    "fr": "Dracorune impossible",
+    "en": "Dracorune not possible"
   }
 ]
