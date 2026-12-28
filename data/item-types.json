@@ -1414,5 +1414,17 @@
     "superTypeId": 6,
     "categoryId": 1,
     "fr": "Nourriture évènementielle"
+  },
+  {
+    "id": 340,
+    "superTypeId": 9,
+    "categoryId": 2,
+    "fr": "Fragment de Dracorune"
+  },
+  {
+    "id": 341,
+    "superTypeId": 9,
+    "categoryId": 2,
+    "fr": "Dracorune"
   }
 ]
